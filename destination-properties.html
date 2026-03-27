@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destination Properties - ExploreEase</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero-sub {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1600');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">HOME</a>
+                <div class="nav-dropdown">
+                    <p class="nav-link">ABOUT US</p>
+                    <div class="nav-dropdown-content">
+                        <a href="history.html">Our History</a>
+                        <a href="travel-advisor.html">Our Travel Advisor</a>
+                        <a href="expertise.html">Our Expertise</a>
+                        <a href="travel-cares.html">Travel Cares</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <p class="nav-link">TRAVEL BENEFITS</p>
+                    <div class="nav-dropdown-content">
+                        <a href="vip-services.html">VIP Services</a>
+                        <a href="world-finest-accommodations.html">World Finest Accommodations</a>
+                        <a href="partners-hotels.html">Partners &amp; Hotels</a>
+                        <a href="connections.html">Connections</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <p class="nav-link">CURATED &amp; BESPOKE TRAVELS</p>
+                    <div class="nav-dropdown-content">
+                        <a href="private-commercial-air.html">Private &amp; Commercial Air Travels</a>
+                        <a href="cruise-travel.html">Cruise Travel</a>
+                        <a href="luxury-rails.html">Luxurious Rails Travel</a>
+                        <a href="car-driver-services.html">Car &amp; Driver Services</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <p class="nav-link">PUBLICATIONS</p>
+                    <div class="nav-dropdown-content">
+                        <a href="travel-inspiration.html">Travel Inspiration</a>
+                        <a href="destination-properties.html">Destination Properties</a>
+                        <a href="client-testimonials.html">Client Testimonials</a>
+                        <a href="travel-news.html">Travel News</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <p class="nav-link">CLIENT SERVICES</p>
+                    <div class="nav-dropdown-content">
+                        <a href="online-passport-renewal.html">Online Passport Renewal</a>
+                        <a href="passport-visa-service.html">Passport &amp; Visa Full Service</a>
+                        <a href="travel-insurance.html">Travel Insurance</a>
+                        <a href="luggage-shipping.html">Luggage Shipping</a>
+                        <a href="medjet-assist.html">MedJet Assist</a>
+                        <a href="private-photography.html">Private Worldwide Photography</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-link">CONTACT US</a>
+            </div>
+            <div class="settings-container">
+                <div class="settings-icon" onclick="toggleSettings()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19.14 12.94C19.18 12.64 19.2 12.33 19.2 12C19.2 11.67 19.18 11.36 19.14 11.06L21.69 9.06C21.89 8.90 21.97 8.64 21.84 8.43L19.54 4.57C19.40 4.33 19.12 4.25 18.88 4.34L16.04 5.64C15.48 5.20 14.87 4.84 14.19 4.60L13.8 1.60C13.75 1.33 13.52 1.13 13.25 1.13H10.75C10.48 1.13 10.25 1.33 10.20 1.60L9.81 4.60C9.13 4.84 8.52 5.21 7.96 5.64L5.12 4.34C4.88 4.24 4.59 4.33 4.45 4.57L2.15 8.43C2.02 8.64 2.11 8.90 2.31 9.06L4.86 11.06C4.82 11.36 4.8 11.67 4.8 12C4.8 12.33 4.82 12.64 4.86 12.94L2.31 14.94C2.11 15.10 2.02 15.36 2.15 15.57L4.45 19.43C4.59 19.67 4.87 19.75 5.12 19.66L7.96 18.36C8.52 18.80 9.13 19.16 9.81 19.40L10.20 22.40C10.25 22.67 10.48 22.87 10.75 22.87H13.25C13.52 22.87 13.75 22.67 13.80 22.40L14.19 19.40C14.87 19.16 15.48 18.79 16.04 18.36L18.88 19.66C19.12 19.76 19.40 19.67 19.54 19.43L21.84 15.57C21.97 15.36 21.88 15.10 21.69 14.94L19.14 12.94ZM12 15.6C10.32 15.6 8.96 14.24 8.96 12.56C8.96 10.88 10.32 9.52 12 9.52C13.68 9.52 15.04 10.88 15.04 12.56C15.04 14.24 13.68 15.6 12 15.6Z" fill="white"/>
+                    </svg>
+                </div>
+                <div class="settings-dropdown" id="settingsDropdown">
+                    <div class="settings-menu">
+                        <a href="#" onclick="logout()" class="settings-item logout-item">Logout</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-sub">
+        <div class="hero-content">
+            <h1>Destination Properties</h1>
+            <p>Remarkable properties in the world's most sought-after destinations — each one a destination in itself.</p>
+            <a href="contact.html" class="cta-btn">Get In Touch</a>
+        </div>
+    </section>
+
+    <section class="container" style="padding: 80px 20px;">
+        <h2 style="font-size:2.5rem; margin-bottom:15px; text-align:center;">Properties Worth Traveling For</h2>
+        <p style="text-align:center; max-width:700px; margin:0 auto 50px;">These aren't just hotels — they are the reason you travel. Our featured destination properties redefine what luxury accommodation means.</p>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:30px;">
+            <div style="border-radius:16px; overflow:hidden; box-shadow:0 4px 25px rgba(0,0,0,0.1);">
+                <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=600" alt="Desert Resort" style="width:100%; height:220px; object-fit:cover;">
+                <div style="padding:25px; background:#fff;"><h3>Aman Resorts, Amangiri</h3><p>Utah desert canyon retreat — minimalist perfection meets raw nature.</p></div>
+            </div>
+            <div style="border-radius:16px; overflow:hidden; box-shadow:0 4px 25px rgba(0,0,0,0.1);">
+                <img src="https://images.unsplash.com/photo-1561501900-3701fa6a0864?w=600" alt="Overwater" style="width:100%; height:220px; object-fit:cover;">
+                <div style="padding:25px; background:#fff;"><h3>Soneva Jani, Maldives</h3><p>Overwater villas with retractable roofs for stargazing.</p></div>
+            </div>
+            <div style="border-radius:16px; overflow:hidden; box-shadow:0 4px 25px rgba(0,0,0,0.1);">
+                <img src="https://images.unsplash.com/photo-1568495248636-6432b97bd949?w=600" alt="Swiss" style="width:100%; height:220px; object-fit:cover;">
+                <div style="padding:25px; background:#fff;"><h3>Badrutt's Palace, St. Moritz</h3><p>Legendary Alpine grandeur since 1896.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ExploreEase</h3>
+                    <p>Your trusted guide to exploring the incredible diversity and beauty of the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ExploreEase. All rights reserved. Made with &#10084;&#65039; for Incredible India.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>
